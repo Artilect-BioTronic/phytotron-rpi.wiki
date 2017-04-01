@@ -1,6 +1,5 @@
-Welcome to the phytotron-rpi wiki!
 
-## Installation et configuration ##
+# Installation et configuration
 
 * [[Système de base : Rasbian Jessie Lite]]
 * [[Point d'accès Wifi]]
