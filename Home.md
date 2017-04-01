@@ -5,5 +5,7 @@
 * [[Point d'accès Wifi]]
 * [[Broker MQTT : mosquitto]]
 * [[Python]]
-* Interface utilisateur : OpenHab (à venir)
-* Base de donnée : MySQL (à venir)
+* Interface utilisateur : 
+  * [[OpenHab]] (à venir)
+* Base de donnée :
+  * [[MySQL]] (à venir)
