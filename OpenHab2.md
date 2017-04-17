@@ -35,3 +35,9 @@ Il suffit de suivre la documentation :
     * NTP Binding : affichage de l'heure récupérée sur Internet
   * dans les Persistence :
     * MySQL Persistence : pour enregistrer toutes les données dans une base MySQL
+
+## Persistance avec MySQL
+
+Il est intéressant voire indispensable d'enresgitrer les données collecter pour un traitement ultérieur. Pour cette persistance des données on utilise une base de données [[MySQL]] installée sur le Raspberry Pi (voir la page dédiée à son installation et configuration : [[MySQL]]).
+
+On édite d'abord le fichier du service <code>/etc/openhab2/services/mysql.cfg</code> (avec les paramètres utilisés lors de la création de la base [[MySQL]], puis les paramètres de la persistence proprement dites en créant un fichier dans <code>/etc/openhab2/persistence</code> (à venir...).
