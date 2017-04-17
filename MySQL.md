@@ -37,6 +37,7 @@ Création d'un nouvel utilisateur <code>phytotron</code> avec le mot de passe <c
     mysql> FLUSH PRIVILEGES;
 
 Et on quitte l'invite de MySQL:
-    quit
 
-Et on peut retourner finir de configurer [[OpenHab2]] pour la persistance.
+    mysql> quit
+
+Et on peut retourner finir de configurer [[OpenHab2]] pour configurer la persistance.
