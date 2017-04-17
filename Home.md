@@ -6,7 +6,7 @@
 * [[Broker MQTT : mosquitto]]
 * [[Python]]
 * Interface utilisateur : 
-  * [[OpenHab]] (à venir)
+  * [[OpenHab2]] (à venir)
 * Base de donnée :
   * [[MySQL]]
   * [[InfluxDb]] (base de donnée dédié série temporelle : remplacement potentiel de MySQL pour le projet... à voir)
