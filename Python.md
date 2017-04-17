@@ -1,9 +1,10 @@
 # Installation
 Python est déjà présent sur le système Raspbian Lite mis quelques paquets vont nous manquer:
 
-    sudo apt-get install python3-pip sense-hat
+    sudo apt-get install python3-pip python3-picamera sense-hat
 
-* python-pip va nous aider à installer les paquets Python.
+* python3-pip va nous aider à installer les paquets Python.
+* python3-picamera : permet d'utiliser facilement un module Picamera en Python
 * sense-hat (optionnel) : il ajoute le support (Python et autre) du « Sense Hat » une carte d’extension pour Raspberry Pi bien pratique pour quelques tests (https://www.raspberrypi.org/products/sense-hat/).
 
 On installe ensuite les paquets Python pour MQTT (qui nécessite `setuptools` qui a besoin de la dernière version à jur de pip) et pour la communication sur port série :
