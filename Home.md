@@ -8,4 +8,5 @@
 * Interface utilisateur : 
   * [[OpenHab]] (à venir)
 * Base de donnée :
-  * [[MySQL]] (à venir)
+  * [[MySQL]]
+  * [[InfluxDb]] (base de donnée dédié série temporelle : remplacement potentiel de MySQL pour le projet... à voir)
