@@ -1,7 +1,7 @@
 
 # Installation et configuration
 
-* [[Système de base : Rasbian Jessie Lite]]
+* [[Système de base : Raspbian Jessie Lite]]
 * [[Point d'accès Wifi]]
 * [[Broker MQTT : mosquitto]]
 * [[Python]]
