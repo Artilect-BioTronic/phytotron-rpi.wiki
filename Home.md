@@ -5,6 +5,7 @@
 * [[Point d'accès Wifi]]
 * [[Broker MQTT : mosquitto]]
 * [[Python]]
+* [[Connexion avec Arduino]]
 * Interface utilisateur : 
   * [[OpenHab2]] (à venir)
 * Base de donnée :
