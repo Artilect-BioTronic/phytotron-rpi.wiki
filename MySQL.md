@@ -40,4 +40,6 @@ Et on quitte l'invite de MySQL:
 
     mysql> quit
 
+**Egalemement** on peut utiliser un autre nom de base pour notre installation spécifique de phytotron: `OH_phytotron`. En effet cela permet d'utiliser openhab pour des montages différents.
+
 Et on peut retourner finir de configurer [[OpenHab2]] pour configurer la persistance.
