@@ -34,6 +34,8 @@ Inconvénient :
 
 ## Python + Flask-Bootstrap + D3.Js
 
+Licences : PSFL, MIT et BSD (toutes OpenSource et libres)
+
 Python pour le code
 Flask-Bootstrap (module Python) pour générer le site
 D3.js pour les graphes dynamiques
