@@ -36,8 +36,8 @@ Inconvénient :
 
 Licences : PSFL, MIT et BSD (toutes OpenSource et libres)
 
-Python pour le code
-Flask-Bootstrap (module Python) pour générer le site
+Python pour le code, 
+Flask-Bootstrap (module Python) pour générer le site multiplateforme, 
 D3.js pour les graphes dynamiques
 
 Avantage :
