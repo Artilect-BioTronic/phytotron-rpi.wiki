@@ -22,4 +22,33 @@ Le fichier contient des messages valides et des vieux messages à effacer. J'éd
 
     grep -e phytotron/test -e oldtopic/inutile topic2check  >  topic2clean
 
+Je peux nettoyer tous les topics de _topic2clean_ en utilisant la boucle:
 
+    while read -r line
+    do
+       mosquitto_pub -r -m "" -t ${line%% *}
+    done < topic2clean
+
+De manière plus claire, j'ai écrit le script:
+
+    #!/bin/bash
+    
+    # use to clean old unused topics
+    # if needed you will add option to mosquitto_pub : -u user -P passwd
+    
+    USAGE="usage: mosquitto_clean.bash <file>
+    it will clean old unused topics
+    <file>  lists topics to clean, one on each line"
+    
+    if [ $# -lt 1 ]; then
+       echo "$USAGE"; exit
+    fi
+    
+    while read -r line
+    do
+       mosquitto_pub -r -m "" -t ${line%% *}
+    done < $1
+
+Je le lance par la commande:
+
+    mosquitto_clean.bash topic2clean
